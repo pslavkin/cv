@@ -1,0 +1,2046 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024/Arch Linux) (preloaded format=pdflatex 2025.1.22)  2 DEC 2025 08:47
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**\def\picHigh{}\def\idiomaUs{}\def\portfolioSi{}\def\direccionBrc{}\input{cv}
+(./cv.tex (./config/header.tex
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncv.cls
+Document Class: moderncv 2015/07/28 v2.0.0 modern curriculum vitae and letter d
+ocument class
+(/usr/share/texmf-dist/tex/latex/base/size11.clo
+File: size11.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+(/usr/share/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count188
+)
+(/usr/share/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
+)
+(/usr/share/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(/usr/share/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(/usr/share/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+)
+(/usr/share/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+)
+(/usr/share/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2024/02/20 v1.0g Color table columns (DPC)
+
+(/usr/share/texmf-dist/tex/latex/tools/array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen140
+\ar@mcellbox=\box51
+\extrarowheight=\dimen141
+\NC@list=\toks17
+\extratabsurround=\skip48
+\backup@length=\skip49
+\ar@cellbox=\box52
+)
+\everycr=\toks18
+\minrowclearance=\skip50
+\rownum=\count189
+)
+(/usr/share/texmf-dist/tex/generic/iftex/ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+
+(/usr/share/texmf-dist/tex/generic/iftex/iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+(/usr/share/texmf-dist/tex/generic/iftex/ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(/usr/share/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(/usr/share/texmf-dist/tex/latex/lm/lmodern.sty
+Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
+)
+(/usr/share/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(/usr/share/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+(/usr/share/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(/usr/share/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(/usr/share/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+)
+\Gin@req@height=\dimen142
+\Gin@req@width=\dimen143
+)
+(/usr/share/texmf-dist/tex/latex/adjustbox/adjustbox.sty
+Package: adjustbox 2022/10/17 v1.3a Adjusting TeX boxes (trim, clip, ...)
+
+(/usr/share/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(/usr/share/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks20
+\XKV@tempa@toks=\toks21
+)
+\XKV@depth=\count190
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+(/usr/share/texmf-dist/tex/latex/adjustbox/adjcalc.sty
+Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back
+-ends (calc, etex, pgfmath)
+)
+(/usr/share/texmf-dist/tex/latex/adjustbox/trimclip.sty
+Package: trimclip 2020/08/19 v1.2 Trim and clip general TeX material
+
+(/usr/share/texmf-dist/tex/latex/collectbox/collectbox.sty
+Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
+\collectedbox=\box53
+)
+\tc@llx=\dimen144
+\tc@lly=\dimen145
+\tc@urx=\dimen146
+\tc@ury=\dimen147
+Package trimclip Info: Using driver 'tc-pdftex.def'.
+
+(/usr/share/texmf-dist/tex/latex/adjustbox/tc-pdftex.def
+File: tc-pdftex.def 2019/01/04 v2.2 Clipping driver for pdftex
+))
+\adjbox@Width=\dimen148
+\adjbox@Height=\dimen149
+\adjbox@Depth=\dimen150
+\adjbox@Totalheight=\dimen151
+\adjbox@pwidth=\dimen152
+\adjbox@pheight=\dimen153
+\adjbox@pdepth=\dimen154
+\adjbox@ptotalheight=\dimen155
+
+(/usr/share/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty
+Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
+\c@checkoddpage=\count191
+)
+(/usr/share/texmf-dist/tex/latex/varwidth/varwidth.sty
+Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
+\@vwid@box=\box54
+\sift@deathcycles=\count192
+\@vwid@loff=\dimen156
+\@vwid@roff=\dimen157
+))
+(/usr/share/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count193
+\float@exts=\toks22
+\float@box=\box55
+\@float@everytoks=\toks23
+\@floatcapt=\box56
+)
+(/usr/share/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(/usr/share/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen158
+\captionmargin=\dimen159
+\caption@leftmargin=\dimen160
+\caption@rightmargin=\dimen161
+\caption@width=\dimen162
+\caption@indent=\dimen163
+\caption@parindent=\dimen164
+\caption@hangindent=\dimen165
+\abovecaptionskip=\skip51
+\belowcaptionskip=\skip52
+Package caption Info: Document class w/o caption stuff detected.
+)
+\c@caption@flags=\count194
+\c@continuedfloat=\count195
+Package caption Info: float package is loaded.
+)
+\@float@every@figure=\toks24
+\c@figure=\count196
+
+(/usr/share/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks25
+\inpenc@posthook=\toks26
+)
+(/usr/share/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2024/02/07 v24.2 The Babel package
+\babel@savecnt=\count197
+\U@D=\dimen166
+\l@unhyphenated=\language10
+
+(/usr/share/texmf-dist/tex/generic/babel/txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count198
+
+(/usr/share/texmf-dist/tex/generic/babel-spanish/spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks27
+\es@quotdepth=\count199
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+)
+(/usr/share/texmf-dist/tex/generic/babel-english/english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language5). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language5). Reported on input line 108.
+))
+(/usr/share/texmf-dist/tex/generic/babel/locale/en/babel-english.tex
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 11.
+)
+(/usr/share/texmf-dist/tex/generic/babel/locale/es/babel-spanish.tex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+)
+(/usr/share/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+Package: fancyhdr 2022/11/09 v4.1 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip53
+\f@nch@O@elh=\skip54
+\f@nch@O@erh=\skip55
+\f@nch@O@olh=\skip56
+\f@nch@O@orh=\skip57
+\f@nch@O@elf=\skip58
+\f@nch@O@erf=\skip59
+\f@nch@O@olf=\skip60
+\f@nch@O@orf=\skip61
+)
+(/home/pslavkin/texmf/tex/latex/moderncv/tweaklist.sty)
+(/usr/share/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count266
+\calc@Bcount=\count267
+\calc@Adimen=\dimen167
+\calc@Bdimen=\dimen168
+\calc@Askip=\skip62
+\calc@Bskip=\skip63
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count268
+\calc@Cskip=\skip64
+)
+(/usr/share/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+(/usr/share/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2024-02-20 L3 programming layer (loader) 
+
+(/usr/share/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-02-20 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count269
+\l__pdf_internal_box=\box57
+))
+Package: xparse 2024-02-18 L3 Experimental document command parser
+)
+(/usr/share/texmf-dist/tex/latex/microtype/microtype.sty
+Package: microtype 2023/03/13 v3.1a Micro-typographical refinements (RS)
+\MT@toks=\toks28
+\MT@tempbox=\box58
+\MT@count=\count270
+LaTeX Info: Redefining \noprotrusionifhmode on input line 1059.
+LaTeX Info: Redefining \leftprotrusion on input line 1060.
+\MT@prot@toks=\toks29
+LaTeX Info: Redefining \rightprotrusion on input line 1078.
+LaTeX Info: Redefining \textls on input line 1368.
+\MT@outer@kern=\dimen169
+LaTeX Info: Redefining \textmicrotypecontext on input line 1988.
+\MT@listname@count=\count271
+
+(/usr/share/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+File: microtype-pdftex.def 2023/03/13 v3.1a Definitions specific to pdftex (RS)
+
+LaTeX Info: Redefining \lsstyle on input line 902.
+LaTeX Info: Redefining \lslig on input line 902.
+\MT@outer@space=\skip65
+)
+Package microtype Info: Loading configuration file microtype.cfg.
+
+(/usr/share/texmf-dist/tex/latex/microtype/microtype.cfg
+File: microtype.cfg 2023/03/13 v3.1a microtype main configuration file (RS)
+))
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncvcollection.sty
+Package: moderncvcollection 2015/07/28 v2.0.0 moderncv collections
+\c@collection@iterator=\count272
+)
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncvcompatibility.sty
+Package: moderncvcompatibility 2015/07/28 v2.0.0 modern curriculum vitae and le
+tter compatibility patches
+)
+\c@collection@phones@count=\count273
+\c@collection@socials@count=\count274
+\c@cvcolumnscounter=\count275
+\c@cvcolumnsautowidthcounter=\count276
+\c@tmpiteratorcounter=\count277
+\cvcolumnsdummywidth=\skip66
+\cvcolumnswidth=\skip67
+\cvcolumnsautowidth=\skip68
+\cvcolumnautowidth=\skip69
+\bibindent=\skip70
+)
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncvstyleclassic.sty
+Package: moderncvstyleclassic 2015/07/28 v2.0.0 modern curriculum vitae and let
+ter style scheme: classic
+
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncviconsmarvosym.sty
+Package: moderncviconsmarvosym 2015/07/28 v2.0.0 modern curriculum vitae and le
+tter icons: marvosym
+
+(/usr/share/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(/usr/share/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(/usr/share/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks30
+\pgfutil@tempdima=\dimen170
+\pgfutil@tempdimb=\dimen171
+)
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box59
+)
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(/usr/share/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(/usr/share/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks31
+\pgfkeys@temptoks=\toks32
+
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.te
+x
+\pgfkeys@tmptoks=\toks33
+))
+\pgf@x=\dimen172
+\pgf@y=\dimen173
+\pgf@xa=\dimen174
+\pgf@ya=\dimen175
+\pgf@xb=\dimen176
+\pgf@yb=\dimen177
+\pgf@xc=\dimen178
+\pgf@yc=\dimen179
+\pgf@xd=\dimen180
+\pgf@yd=\dimen181
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count278
+\c@pgf@countb=\count279
+\c@pgf@countc=\count280
+\c@pgf@countd=\count281
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count282
+ (/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count283
+\pgfsyssoftpath@bigbuffer@items=\count284
+)
+(/usr/share/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen182
+\pgfmath@count=\count285
+\pgfmath@box=\box60
+\pgfmath@toks=\toks37
+\pgfmath@stack@operand=\toks38
+\pgfmath@stack@operation=\toks39
+)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code
+.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.te
+x) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics
+.code.tex) (/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count286
+))
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen183
+\pgf@picmaxx=\dimen184
+\pgf@picminy=\dimen185
+\pgf@picmaxy=\dimen186
+\pgf@pathminx=\dimen187
+\pgf@pathmaxx=\dimen188
+\pgf@pathminy=\dimen189
+\pgf@pathmaxy=\dimen190
+\pgf@xx=\dimen191
+\pgf@xy=\dimen192
+\pgf@yx=\dimen193
+\pgf@yy=\dimen194
+\pgf@zx=\dimen195
+\pgf@zy=\dimen196
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen197
+\pgf@path@lasty=\dimen198
+) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen199
+\pgf@shorten@start@additional=\dimen256
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box61
+\pgf@hbox=\box62
+\pgf@layerbox@main=\box63
+\pgf@picture@serial@count=\count287
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen257
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.t
+ex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen258
+\pgf@pt@y=\dimen259
+\pgf@pt@temp=\dimen260
+) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.te
+x
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen261
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen262
+\pgf@sys@shading@range@num=\count288
+\pgf@shadingcount=\count289
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box64
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box65
+)
+(/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen263
+\pgf@nodesepend=\dimen264
+)
+(/usr/share/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(/usr/share/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(/usr/share/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex))
+(/usr/share/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(/usr/share/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(/usr/share/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen265
+\pgffor@skip=\dimen266
+\pgffor@stack=\toks40
+\pgffor@toks=\toks41
+))
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.te
+x
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count290
+\pgfplotmarksize=\dimen267
+)
+\tikz@lastx=\dimen268
+\tikz@lasty=\dimen269
+\tikz@lastxsaved=\dimen270
+\tikz@lastysaved=\dimen271
+\tikz@lastmovetox=\dimen272
+\tikz@lastmovetoy=\dimen273
+\tikzleveldistance=\dimen274
+\tikzsiblingdistance=\dimen275
+\tikz@figbox=\box66
+\tikz@figbox@bg=\box67
+\tikz@tempbox=\box68
+\tikz@tempbox@bg=\box69
+\tikztreelevel=\count291
+\tikznumberofchildren=\count292
+\tikznumberofcurrentchild=\count293
+\tikz@fig@count=\count294
+ (/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count295
+\pgfmatrixcurrentcolumn=\count296
+\pgf@matrix@numberofcolumns=\count297
+)
+\tikz@expandcount=\count298
+
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+topaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))) (/home/pslavkin/texmf/tex/latex/moderncv/moderncvheadi.sty
+Package: moderncvheadi 2015/07/28 v2.0.0 modern curriculum vitae and letter hea
+der variant: 1
+\quotewidth=\skip71
+\makecvheadnamewidth=\skip72
+) (/home/pslavkin/texmf/tex/latex/moderncv/moderncvbodyi.sty
+Package: moderncvbodyi 2015/07/28 v2.0.0 modern curriculum vitae and letter bod
+y variant: 1
+\hintscolumnwidth=\skip73
+\separatorcolumnwidth=\skip74
+\maincolumnwidth=\skip75
+\doubleitemcolumnwidth=\skip76
+\listitemsymbolwidth=\skip77
+LaTeX Font Info:    Trying to load font information for U+mvs on input line 46.
+
+
+(/usr/share/texmf-dist/tex/latex/marvosym/umvs.fd)
+\listitemcolumnwidth=\skip78
+\listdoubleitemcolumnwidth=\skip79
+\baseletterheight=\skip80
+\cvitemwithcommentbox=\box70
+\cvitemwithcommentskilllength=\skip81
+\cvitemwithcommentcommentlength=\skip82
+))
+(/home/pslavkin/texmf/tex/latex/moderncv/moderncvcolorred.sty
+Package: moderncvcolorred 2015/07/28 v2.0.0 modern curriculum vitae and letter 
+color scheme: red
+)
+(/usr/share/texmf-dist/tex/latex/geometry/geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(/usr/share/texmf-dist/tex/generic/iftex/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count299
+\Gm@cntv=\count300
+\c@Gm@tempcnt=\count301
+\Gm@bindingoffset=\dimen276
+\Gm@wd@mp=\dimen277
+\Gm@odd@mp=\dimen278
+\Gm@even@mp=\dimen279
+\Gm@layoutwidth=\dimen280
+\Gm@layoutheight=\dimen281
+\Gm@layouthoffset=\dimen282
+\Gm@layoutvoffset=\dimen283
+\Gm@dimlist=\toks42
+)
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+mindmap.code.tex
+File: tikzlibrarymindmap.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+trees.code.tex
+File: tikzlibrarytrees.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+decorations.code.tex
+(/usr/share/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen284
+\pgfdecoratedremainingdistance=\dimen285
+\pgfdecoratedinputsegmentcompleteddistance=\dimen286
+\pgfdecoratedinputsegmentremainingdistance=\dimen287
+\pgf@decorate@distancetomove=\dimen288
+\pgf@decorate@repeatstate=\count302
+\pgfdecorationsegmentamplitude=\dimen289
+\pgfdecorationsegmentlength=\dimen290
+)
+\tikz@lib@dec@box=\box71
+))
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+shadows.code.tex
+File: tikzlibraryshadows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrary
+fadings.code.tex
+File: tikzlibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+
+(/usr/share/texmf-dist/tex/generic/pgf/libraries/pgflibraryfadings.code.tex
+File: pgflibraryfadings.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(/usr/share/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks43
+\verbatim@line=\toks44
+\verbatim@in@stream=\read4
+)
+(/usr/share/texmf-dist/tex/latex/caption/subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count303
+)
+(/usr/share/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip83
+\enit@outerparindent=\dimen291
+\enit@toks=\toks45
+\enit@inbox=\box72
+\enit@count@id=\count304
+\enitdp@description=\count305
+)
+(/usr/share/texmf-dist/tex/latex/fontawesome/fontawesome.sty
+Package: fontawesome 2016/05/15 v4.6.3.1 font awesome icons
+
+(/usr/share/texmf-dist/tex/latex/fontawesome/fontawesomesymbols-generic.tex)
+(/usr/share/texmf-dist/tex/latex/fontawesome/fontawesomesymbols-pdftex.tex)))
+(./config/links.tex) (./config/dictionary.tex) (./sections/all/tittle.tex)
+(/usr/share/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2024-01-20 v7.01h Hypertext links for LaTeX
+
+(/usr/share/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/usr/share/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/usr/share/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/usr/share/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/usr/share/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/usr/share/texmf-dist/tex/generic/infwarerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(/usr/share/texmf-dist/tex/latex/hycolor/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/usr/share/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(/usr/share/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(/usr/share/texmf-dist/tex/latex/refcount/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/usr/share/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/usr/share/texmf-dist/tex/latex/kvoptions/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count306
+)
+\@linkdim=\dimen292
+\Hy@linkcounter=\count307
+\Hy@pagecounter=\count308
+
+(/usr/share/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2024-01-20 v7.01h Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/usr/share/texmf-dist/tex/generic/intcalc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count309
+
+(/usr/share/texmf-dist/tex/latex/hyperref/puenc.def
+File: puenc.def 2024-01-20 v7.01h Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Option `unicode' set `true' on input line 4062.
+Package hyperref Info: Hyper figures OFF on input line 4179.
+Package hyperref Info: Link nesting OFF on input line 4184.
+Package hyperref Info: Hyper index ON on input line 4187.
+Package hyperref Info: Plain pages OFF on input line 4194.
+Package hyperref Info: Backreferencing OFF on input line 4199.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4446.
+\c@Hy@tempcnt=\count310
+LaTeX Info: Redefining \url on input line 4784.
+\XeTeXLinkMargin=\dimen293
+
+(/usr/share/texmf-dist/tex/generic/bitset/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/usr/share/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count311
+\Field@Width=\dimen294
+\Fld@charsize=\dimen295
+Package hyperref Info: Hyper figures OFF on input line 6063.
+Package hyperref Info: Link nesting OFF on input line 6068.
+Package hyperref Info: Hyper index ON on input line 6071.
+Package hyperref Info: backreferencing OFF on input line 6078.
+Package hyperref Info: Link coloring OFF on input line 6083.
+Package hyperref Info: Link coloring with OCG OFF on input line 6088.
+Package hyperref Info: PDF/A mode OFF on input line 6093.
+
+(/usr/share/texmf-dist/tex/latex/base/atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count312
+\c@Item=\count313
+\c@Hfootnote=\count314
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(/usr/share/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2024-01-20 v7.01h Hyperref driver for pdfTeX
+
+(/usr/share/texmf-dist/tex/latex/base/atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count315
+\c@bookmark@seq@number=\count316
+
+(/usr/share/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(/usr/share/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip84
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 11.
+Package hyperref Info: Option `breaklinks' set `true' on input line 11.
+Package hyperref Info: Option `bookmarksopen' set `true' on input line 11.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 11
+.
+
+(/usr/share/texmf-dist/tex/latex/lm/t1lmr.fd
+File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+) (./cv.aux
+
+LaTeX Warning: Label `fig:pal_robotics' multiply defined.
+
+
+LaTeX Warning: Label `fig:novo_space' multiply defined.
+
+
+LaTeX Warning: Label `fig:novo_space' multiply defined.
+
+
+LaTeX Warning: Label `fig:novo_space' multiply defined.
+
+
+LaTeX Warning: Label `fig:titulos_del_itba' multiply defined.
+
+
+LaTeX Warning: Label `fig:titulos_del_itba' multiply defined.
+
+
+LaTeX Warning: Label `fig:latex' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:latex' multiply defined.
+
+)
+\openout1 = `cv.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
+1.
+ (/usr/share/texmf-dist/tex/latex/lm/t1lmss.fd
+File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+(/usr/share/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count317
+\scratchdimen=\dimen296
+\scratchbox=\box73
+\nofMPsegments=\count318
+\nofMParguments=\count319
+\everyMPshowfont=\toks46
+\MPscratchCnt=\count320
+\MPscratchDim=\dimen297
+\MPnumerator=\count321
+\makeMPintoPDFobject=\count322
+\everyMPtoPDFconversion=\toks47
+) (/usr/share/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/usr/share/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: End \AtBeginDocument code.
+LaTeX Info: Redefining \microtypecontext on input line 11.
+Package microtype Info: Applying patch `item' on input line 11.
+Package microtype Info: Applying patch `toc' on input line 11.
+Package microtype Info: Applying patch `eqnum' on input line 11.
+Package microtype Info: Applying patch `footnote' on input line 11.
+Package microtype Info: Applying patch `verbatim' on input line 11.
+Package microtype Info: Generating PDF output.
+Package microtype Info: Character protrusion enabled (level 2).
+Package microtype Info: Using default protrusion set `alltext'.
+Package microtype Info: Automatic font expansion enabled (level 2),
+(microtype)             stretch: 20, shrink: 20, step: 1, non-selected.
+Package microtype Info: Using default expansion set `alltext-nott'.
+LaTeX Info: Redefining \showhyphens on input line 11.
+Package microtype Info: No adjustment of tracking.
+Package microtype Info: No adjustment of interword spacing.
+Package microtype Info: No adjustment of character kerning.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(29.87721pt, 537.75343pt, 29.87723pt)
+* v-part:(T,H,B)=(33.80392pt, 760.53699pt, 50.70593pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=537.75343pt
+* \textheight=760.53699pt
+* \oddsidemargin=-42.39278pt
+* \evensidemargin=-42.39278pt
+* \topmargin=-75.46606pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package hyperref Info: Link coloring ON on input line 11.
+(./cv.out) (./cv.out)
+\@outlinefile=\write4
+\openout4 = `cv.out'.
+
+\pagenumberwidth=\skip85
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 11.
+\makecvheaddetailsbox=\box74
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
+2.
+ (/usr/share/texmf-dist/tex/latex/lm/ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+(/usr/share/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
+(RS)
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
+2.
+
+(/usr/share/texmf-dist/tex/latex/lm/omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+12.
+
+(/usr/share/texmf-dist/tex/latex/lm/omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+12.
+
+(/usr/share/texmf-dist/tex/latex/lm/omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 12.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 12.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 12.
+
+(/usr/share/texmf-dist/tex/latex/microtype/mt-mvs.cfg
+File: mt-mvs.cfg 2006/07/05 v1.1 microtype config. file: Marvosym Euro (RS)
+)
+\makecvheadpicturebox=\box75
+<pic/high/cara2020_novo.png, id=211, 745.78625pt x 568.1225pt>
+File: pic/high/cara2020_novo.png Graphic file (type png)
+<use pic/high/cara2020_novo.png>
+Package pdftex.def Info: pic/high/cara2020_novo.png  used on input line 12.
+(pdftex.def)             Requested size: 130.0pt x 99.02415pt.
+\makecvheaddetailswidth=\skip86
+\makecvheadpicturewidth=\skip87
+\makecvheadnamebox=\box76
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 12.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 12.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 12.
+
+(./sections/us/presentacion.tex
+<pic/high/ofi_dci_brc_2021_1.jpg, id=217, 1927.2pt x 1084.05pt>
+File: pic/high/ofi_dci_brc_2021_1.jpg Graphic file (type jpg)
+<use pic/high/ofi_dci_brc_2021_1.jpg>
+Package pdftex.def Info: pic/high/ofi_dci_brc_2021_1.jpg  used on input line 34
+.
+(pdftex.def)             Requested size: 161.32767pt x 90.74529pt.
+<pic/high/ofi_dci_brc_2021_2.jpg, id=218, 1927.2pt x 1084.05pt>
+File: pic/high/ofi_dci_brc_2021_2.jpg Graphic file (type jpg)
+<use pic/high/ofi_dci_brc_2021_2.jpg>
+Package pdftex.def Info: pic/high/ofi_dci_brc_2021_2.jpg  used on input line 35
+.
+(pdftex.def)             Requested size: 161.32767pt x 90.74529pt.
+<pic/high/ofi_dci_brc_2021_4.jpg, id=219, 1927.2pt x 1084.05pt>
+File: pic/high/ofi_dci_brc_2021_4.jpg Graphic file (type jpg)
+<use pic/high/ofi_dci_brc_2021_4.jpg>
+Package pdftex.def Info: pic/high/ofi_dci_brc_2021_4.jpg  used on input line 36
+.
+(pdftex.def)             Requested size: 161.32767pt x 90.74529pt.
+) (./sections/us/educacion.tex [1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf-dist/fonts
+/enc/dvips/lm/lm-ec.enc} <./pic/high/cara2020_novo.png>]
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 3.
+LaTeX Font Info:    Trying to load font information for TS1+lmss on input line 
+7.
+
+(/usr/share/texmf-dist/tex/latex/lm/ts1lmss.fd
+File: ts1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmss' (encoding: TS1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+) (./sections/us/experiencia.tex [2{/usr/share/texmf-dist/fonts/enc/dvips/lm/lm
+-ts1.enc} <./pic/high/ofi_dci_brc_2021_1.jpg> <./pic/high/ofi_dci_brc_2021_2.jp
+g> <./pic/high/ofi_dci_brc_2021_4.jpg>] [3]) (./sections/us/cursos.tex) (./sect
+ions/us/premios.tex [4]
+LaTeX Font Info:    Font shape `T1/lmss/bx/it' in size <10.95> not available
+(Font)              Font shape `T1/lmss/bx/sl' tried instead on input line 5.
+)
+(./sections/us/publicaciones.tex) (./sections/us/tecnologias.tex
+(./sections/all/tecnologias.tex)
+
+LaTeX Font Warning: Font shape `T1/lmss/m/sc' in size <10.95> not available
+(Font)              Font shape `T1/lmr/m/sc' tried instead on input line 5.
+
+Package microtype Info: Character `029' is missing
+(microtype)             in font `T1/lmr/m/sc/10.95'.
+(microtype)             Ignoring protrusion settings for this character.
+[5] (./sections/all/microcontrollers.tex [6]
+Overfull \hbox (1.914pt too wide) in paragraph at lines 200--200
+ [][][]\T1/lmss/bx/n/10.95 (-20) F28379D[] 
+ []
+
+
+Overfull \hbox (5.52069pt too wide) in paragraph at lines 256--256
+ [][][]\T1/lmss/bx/n/10.95 (-20) M2GL025 
+ []
+
+
+Overfull \hbox (1.08728pt too wide) in paragraph at lines 278--278
+ [][][]\T1/lmss/bx/n/10.95 (-20) Spartan3[] 
+ []
+
+
+Overfull \hbox (1.08728pt too wide) in paragraph at lines 278--278
+ [][][]\T1/lmss/bx/n/10.95 (-20) Spartan6[] 
+ []
+
+)) (./sections/us/idiomas.tex) (./sections/us/recreacion.tex [7]) [8]
+(./sections/all/portfolio.tex (./portfolio/us/pal_robotics.tex
+<pic/high/pal_robotics1.jpg, id=428, 803.0pt x 602.25pt>
+File: pic/high/pal_robotics1.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics1.jpg>
+Package pdftex.def Info: pic/high/pal_robotics1.jpg  used on input line 6.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+<pic/high/pal_robotics2.jpg, id=429, 803.0pt x 602.25pt>
+File: pic/high/pal_robotics2.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics2.jpg>
+Package pdftex.def Info: pic/high/pal_robotics2.jpg  used on input line 7.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+<pic/high/pal_robotics3.jpg, id=430, 803.0pt x 602.25pt>
+File: pic/high/pal_robotics3.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics3.jpg>
+Package pdftex.def Info: pic/high/pal_robotics3.jpg  used on input line 8.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+<pic/high/pal_robotics8.jpg, id=434, 4143.48pt x 3107.61pt>
+File: pic/high/pal_robotics8.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics8.jpg>
+Package pdftex.def Info: pic/high/pal_robotics8.jpg  used on input line 34.
+(pdftex.def)             Requested size: 161.32767pt x 120.96394pt.
+<pic/high/pal_robotics4.jpg, id=435, 1124.2pt x 886.31125pt>
+File: pic/high/pal_robotics4.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics4.jpg>
+Package pdftex.def Info: pic/high/pal_robotics4.jpg  used on input line 35.
+(pdftex.def)             Requested size: 161.32767pt x 127.17972pt.
+<pic/high/pal_robotics6.jpg, id=436, 1124.2pt x 886.31125pt>
+File: pic/high/pal_robotics6.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics6.jpg>
+Package pdftex.def Info: pic/high/pal_robotics6.jpg  used on input line 36.
+(pdftex.def)             Requested size: 161.32767pt x 127.17972pt.
+)
+(./portfolio/us/gastronomous.tex [9 <./pic/high/pal_robotics1.jpg> <./pic/high/
+pal_robotics2.jpg> <./pic/high/pal_robotics3.jpg> <./pic/high/pal_robotics8.jpg
+> <./pic/high/pal_robotics4.jpg> <./pic/high/pal_robotics6.jpg>]
+<pic/high/gastro_clearcore.jpg, id=446, 776.9025pt x 514.92375pt>
+File: pic/high/gastro_clearcore.jpg Graphic file (type jpg)
+<use pic/high/gastro_clearcore.jpg>
+Package pdftex.def Info: pic/high/gastro_clearcore.jpg  used on input line 11.
+(pdftex.def)             Requested size: 161.32767pt x 106.92719pt.
+<pic/high/gastro02.jpg, id=447, 1284.8pt x 722.7pt>
+File: pic/high/gastro02.jpg Graphic file (type jpg)
+<use pic/high/gastro02.jpg>
+Package pdftex.def Info: pic/high/gastro02.jpg  used on input line 12.
+(pdftex.def)             Requested size: 161.32767pt x 90.74529pt.
+<pic/high/gastro04.jpg, id=448, 1284.8pt x 722.7pt>
+File: pic/high/gastro04.jpg Graphic file (type jpg)
+<use pic/high/gastro04.jpg>
+Package pdftex.def Info: pic/high/gastro04.jpg  used on input line 13.
+(pdftex.def)             Requested size: 161.32767pt x 90.74529pt.
+File: pic/high/pal_robotics8.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics8.jpg>
+Package pdftex.def Info: pic/high/pal_robotics8.jpg  used on input line 39.
+(pdftex.def)             Requested size: 161.32767pt x 120.96394pt.
+File: pic/high/pal_robotics4.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics4.jpg>
+Package pdftex.def Info: pic/high/pal_robotics4.jpg  used on input line 40.
+(pdftex.def)             Requested size: 161.32767pt x 127.17972pt.
+File: pic/high/pal_robotics6.jpg Graphic file (type jpg)
+<use pic/high/pal_robotics6.jpg>
+Package pdftex.def Info: pic/high/pal_robotics6.jpg  used on input line 41.
+(pdftex.def)             Requested size: 161.32767pt x 127.17972pt.
+)
+(./portfolio/us/novo.tex
+<pic/high/novo1.jpg, id=453, 1204.5pt x 903.375pt>
+File: pic/high/novo1.jpg Graphic file (type jpg)
+<use pic/high/novo1.jpg>
+Package pdftex.def Info: pic/high/novo1.jpg  used on input line 7.
+(pdftex.def)             Requested size: 161.32767pt x 120.98546pt.
+<pic/high/novo3.jpg, id=454, 1204.5pt x 903.375pt>
+File: pic/high/novo3.jpg Graphic file (type jpg)
+<use pic/high/novo3.jpg>
+Package pdftex.def Info: pic/high/novo3.jpg  used on input line 8.
+(pdftex.def)             Requested size: 161.32767pt x 120.98546pt.
+<pic/high/novo4.jpg, id=455, 803.0pt x 602.25pt>
+File: pic/high/novo4.jpg Graphic file (type jpg)
+<use pic/high/novo4.jpg>
+Package pdftex.def Info: pic/high/novo4.jpg  used on input line 9.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 10/[][]23[][] 
+ []
+
+[10 <./pic/high/gastro_clearcore.jpg> <./pic/high/gastro02.jpg> <./pic/high/gas
+tro04.jpg>]
+<pic/high/novo5.jpg, id=464, 803.0pt x 602.25pt>
+File: pic/high/novo5.jpg Graphic file (type jpg)
+<use pic/high/novo5.jpg>
+Package pdftex.def Info: pic/high/novo5.jpg  used on input line 34.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+<pic/high/novo6.jpg, id=465, 803.0pt x 602.25pt>
+File: pic/high/novo6.jpg Graphic file (type jpg)
+<use pic/high/novo6.jpg>
+Package pdftex.def Info: pic/high/novo6.jpg  used on input line 35.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+<pic/high/novo7.jpg, id=466, 803.0pt x 602.25pt>
+File: pic/high/novo7.jpg Graphic file (type jpg)
+<use pic/high/novo7.jpg>
+Package pdftex.def Info: pic/high/novo7.jpg  used on input line 36.
+(pdftex.def)             Requested size: 161.32767pt x 120.99005pt.
+)
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 11/[][]23[][] 
+ []
+
+[11 <./pic/high/novo1.jpg> <./pic/high/novo3.jpg> <./pic/high/novo4.jpg> <./pic
+/high/novo5.jpg> <./pic/high/novo6.jpg> <./pic/high/novo7.jpg>]
+(./portfolio/us/engineered_arts.tex
+<pic/high/engineered_arts1.png, id=477, 606.265pt x 471.7625pt>
+File: pic/high/engineered_arts1.png Graphic file (type png)
+<use pic/high/engineered_arts1.png>
+Package pdftex.def Info: pic/high/engineered_arts1.png  used on input line 6.
+(pdftex.def)             Requested size: 161.32767pt x 125.53474pt.
+<pic/high/engineered_arts2.png, id=478, 730.73pt x 573.14125pt>
+File: pic/high/engineered_arts2.png Graphic file (type png)
+<use pic/high/engineered_arts2.png>
+Package pdftex.def Info: pic/high/engineered_arts2.png  used on input line 7.
+(pdftex.def)             Requested size: 161.32767pt x 126.53748pt.
+<pic/high/engineered_arts3.png, id=479, 790.955pt x 634.37pt>
+File: pic/high/engineered_arts3.png Graphic file (type png)
+<use pic/high/engineered_arts3.png>
+Package pdftex.def Info: pic/high/engineered_arts3.png  used on input line 8.
+(pdftex.def)             Requested size: 161.32767pt x 129.38846pt.
+) (./portfolio/us/nanocut.tex
+<pic/high/nanocut1.jpg, id=484, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut1.jpg Graphic file (type jpg)
+<use pic/high/nanocut1.jpg>
+Package pdftex.def Info: pic/high/nanocut1.jpg  used on input line 10.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+<pic/high/nanocut2.jpg, id=485, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut2.jpg Graphic file (type jpg)
+<use pic/high/nanocut2.jpg>
+Package pdftex.def Info: pic/high/nanocut2.jpg  used on input line 11.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+<pic/high/nanocut3.jpg, id=486, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut3.jpg Graphic file (type jpg)
+<use pic/high/nanocut3.jpg>
+Package pdftex.def Info: pic/high/nanocut3.jpg  used on input line 12.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+<pic/high/nanocut4.jpg, id=488, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut4.jpg Graphic file (type jpg)
+<use pic/high/nanocut4.jpg>
+Package pdftex.def Info: pic/high/nanocut4.jpg  used on input line 20.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+<pic/high/nanocut5.jpg, id=489, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut5.jpg Graphic file (type jpg)
+<use pic/high/nanocut5.jpg>
+Package pdftex.def Info: pic/high/nanocut5.jpg  used on input line 21.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+<pic/high/nanocut6.jpg, id=490, 953.5625pt x 612.2875pt>
+File: pic/high/nanocut6.jpg Graphic file (type jpg)
+<use pic/high/nanocut6.jpg>
+Package pdftex.def Info: pic/high/nanocut6.jpg  used on input line 22.
+(pdftex.def)             Requested size: 161.32767pt x 103.583pt.
+
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 12/[][]23[][] 
+ []
+
+[12
+pdfTeX warning (ext4): destination with the same identifier (name{subsec:nanocu
+t}) has been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.38       \cvlistitem{728 vias}
+                                 <./pic/high/engineered_arts1.png> <./pic/high/
+engineered_arts2.png> <./pic/high/engineered_arts3.png> <./pic/high/nanocut1.jp
+g> <./pic/high/nanocut2.jpg> <./pic/high/nanocut3.jpg> <./pic/high/nanocut4.jpg
+> <./pic/high/nanocut5.jpg> <./pic/high/nanocut6.jpg>]
+<pic/high/nanocut_3_0_1.jpg, id=503, 690.58pt x 611.28375pt>
+File: pic/high/nanocut_3_0_1.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_1.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_1.jpg  used on input line 72.
+(pdftex.def)             Requested size: 161.32767pt x 142.8029pt.
+<pic/high/nanocut_3_0_2.jpg, id=504, 965.6075pt x 853.1875pt>
+File: pic/high/nanocut_3_0_2.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_2.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_2.jpg  used on input line 73.
+(pdftex.def)             Requested size: 161.32767pt x 142.54039pt.
+<pic/high/nanocut_3_0_3.jpg, id=505, 1556.81625pt x 1379.1525pt>
+File: pic/high/nanocut_3_0_3.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_3.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_3.jpg  used on input line 74.
+(pdftex.def)             Requested size: 161.32767pt x 142.91078pt.
+<pic/high/nanocut_3_0_4.jpg, id=507, 840.13875pt x 786.94pt>
+File: pic/high/nanocut_3_0_4.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_4.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_4.jpg  used on input line 82.
+(pdftex.def)             Requested size: 161.32767pt x 151.10516pt.
+<pic/high/nanocut_3_0_5.jpg, id=508, 1408.26125pt x 1317.92375pt>
+File: pic/high/nanocut_3_0_5.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_5.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_5.jpg  used on input line 83.
+(pdftex.def)             Requested size: 161.32767pt x 150.9648pt.
+<pic/high/nanocut_3_0_6.jpg, id=509, 1693.32625pt x 1584.92125pt>
+File: pic/high/nanocut_3_0_6.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_6.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_6.jpg  used on input line 84.
+(pdftex.def)             Requested size: 161.32767pt x 150.98021pt.
+<pic/high/nanocut_3_0_mounted_board_4.jpg, id=511, 899.36pt x 616.3025pt>
+File: pic/high/nanocut_3_0_mounted_board_4.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_mounted_board_4.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_mounted_board_4.jpg  used on inpu
+t line 93.
+(pdftex.def)             Requested size: 161.32767pt x 110.5535pt.
+<pic/high/nanocut_3_0_mounted_board_2.jpg, id=512, 1251.67625pt x 847.165pt>
+File: pic/high/nanocut_3_0_mounted_board_2.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_mounted_board_2.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_mounted_board_2.jpg  used on inpu
+t line 94.
+(pdftex.def)             Requested size: 161.32767pt x 109.17874pt.
+<pic/high/nanocut_3_0_mounted_board_3.jpg, id=513, 866.23625pt x 920.43875pt>
+File: pic/high/nanocut_3_0_mounted_board_3.jpg Graphic file (type jpg)
+<use pic/high/nanocut_3_0_mounted_board_3.jpg>
+Package pdftex.def Info: pic/high/nanocut_3_0_mounted_board_3.jpg  used on inpu
+t line 95.
+(pdftex.def)             Requested size: 107.54904pt x 114.26805pt.
+)
+(./portfolio/us/wolfcut.tex
+<pic/high/wolfcut1.png, id=516, 916.42375pt x 578.16pt>
+File: pic/high/wolfcut1.png Graphic file (type png)
+<use pic/high/wolfcut1.png>
+Package pdftex.def Info: pic/high/wolfcut1.png  used on input line 11.
+(pdftex.def)             Requested size: 161.32767pt x 101.7794pt.
+<pic/high/wolfcut2.png, id=517, 909.3975pt x 668.4975pt>
+File: pic/high/wolfcut2.png Graphic file (type png)
+<use pic/high/wolfcut2.png>
+Package pdftex.def Info: pic/high/wolfcut2.png  used on input line 12.
+(pdftex.def)             Requested size: 161.32767pt x 118.59027pt.
+<pic/high/wolfcut3.png, id=518, 654.19406pt x 426.84468pt>
+File: pic/high/wolfcut3.png Graphic file (type png)
+<use pic/high/wolfcut3.png>
+Package pdftex.def Info: pic/high/wolfcut3.png  used on input line 13.
+(pdftex.def)             Requested size: 161.32767pt x 105.25848pt.
+
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 13/[][]23[][] 
+ []
+
+[13 <./pic/high/nanocut_3_0_1.jpg> <./pic/high/nanocut_3_0_2.jpg> <./pic/high/n
+anocut_3_0_3.jpg>]
+Underfull \hbox (badness 10000) in paragraph at lines 19--20
+
+ []
+
+<pic/high/wolfcut4.png, id=530, 796.9775pt x 456.70625pt>
+File: pic/high/wolfcut4.png Graphic file (type png)
+<use pic/high/wolfcut4.png>
+Package pdftex.def Info: pic/high/wolfcut4.png  used on input line 23.
+(pdftex.def)             Requested size: 161.32767pt x 92.44766pt.
+<pic/high/wolfcut5.png, id=531, 1371.1225pt x 770.88pt>
+File: pic/high/wolfcut5.png Graphic file (type png)
+<use pic/high/wolfcut5.png>
+Package pdftex.def Info: pic/high/wolfcut5.png  used on input line 24.
+(pdftex.def)             Requested size: 161.32767pt x 90.70192pt.
+<pic/high/wolfcut6.png, id=532, 1371.1225pt x 770.88pt>
+File: pic/high/wolfcut6.png Graphic file (type png)
+<use pic/high/wolfcut6.png>
+Package pdftex.def Info: pic/high/wolfcut6.png  used on input line 25.
+(pdftex.def)             Requested size: 161.32767pt x 90.70192pt.
+) (./portfolio/us/noto.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 14/[][]23[][] 
+ []
+
+[14 <./pic/high/nanocut_3_0_4.jpg> <./pic/high/nanocut_3_0_5.jpg> <./pic/high/n
+anocut_3_0_6.jpg> <./pic/high/nanocut_3_0_mounted_board_4.jpg> <./pic/high/nano
+cut_3_0_mounted_board_2.jpg> <./pic/high/nanocut_3_0_mounted_board_3.jpg> <./pi
+c/high/wolfcut1.png> <./pic/high/wolfcut2.png> <./pic/high/wolfcut3.png>]
+<pic/high/noto5.jpg, id=545, 610.28pt x 457.71pt>
+File: pic/high/noto5.jpg Graphic file (type jpg)
+<use pic/high/noto5.jpg>
+Package pdftex.def Info: pic/high/noto5.jpg  used on input line 16.
+(pdftex.def)             Requested size: 129.06377pt x 96.7994pt.
+<pic/high/noto6.jpg, id=546, 459.21562pt x 280.04625pt>
+File: pic/high/noto6.jpg Graphic file (type jpg)
+<use pic/high/noto6.jpg>
+Package pdftex.def Info: pic/high/noto6.jpg  used on input line 17.
+(pdftex.def)             Requested size: 129.06377pt x 78.70724pt.
+<pic/high/noto7.jpg, id=547, 630.355pt x 408.52625pt>
+File: pic/high/noto7.jpg Graphic file (type jpg)
+<use pic/high/noto7.jpg>
+Package pdftex.def Info: pic/high/noto7.jpg  used on input line 18.
+(pdftex.def)             Requested size: 129.06377pt x 83.64244pt.
+<pic/high/noto8.jpg, id=548, 642.4pt x 481.8pt>
+File: pic/high/noto8.jpg Graphic file (type jpg)
+<use pic/high/noto8.jpg>
+Package pdftex.def Info: pic/high/noto8.jpg  used on input line 19.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/noto9.jpg, id=549, 439.6425pt x 409.53pt>
+File: pic/high/noto9.jpg Graphic file (type jpg)
+<use pic/high/noto9.jpg>
+Package pdftex.def Info: pic/high/noto9.jpg  used on input line 26.
+(pdftex.def)             Requested size: 129.06377pt x 120.2229pt.
+<pic/high/noto10.jpg, id=550, 499.8675pt x 474.77374pt>
+File: pic/high/noto10.jpg Graphic file (type jpg)
+<use pic/high/noto10.jpg>
+Package pdftex.def Info: pic/high/noto10.jpg  used on input line 27.
+(pdftex.def)             Requested size: 129.06377pt x 122.5834pt.
+<pic/high/noto11.jpg, id=551, 542.025pt x 474.77374pt>
+File: pic/high/noto11.jpg Graphic file (type jpg)
+<use pic/high/noto11.jpg>
+Package pdftex.def Info: pic/high/noto11.jpg  used on input line 28.
+(pdftex.def)             Requested size: 129.06377pt x 113.04971pt.
+<pic/high/noto12.jpg, id=552, 321.2pt x 240.9pt>
+File: pic/high/noto12.jpg Graphic file (type jpg)
+<use pic/high/noto12.jpg>
+Package pdftex.def Info: pic/high/noto12.jpg  used on input line 29.
+(pdftex.def)             Requested size: 129.06377pt x 96.79938pt.
+<pic/high/noto1.jpg, id=553, 572.1375pt x 399.4925pt>
+File: pic/high/noto1.jpg Graphic file (type jpg)
+<use pic/high/noto1.jpg>
+Package pdftex.def Info: pic/high/noto1.jpg  used on input line 36.
+(pdftex.def)             Requested size: 129.06377pt x 90.11966pt.
+<pic/high/noto2.jpg, id=554, 582.175pt x 430.60875pt>
+File: pic/high/noto2.jpg Graphic file (type jpg)
+<use pic/high/noto2.jpg>
+Package pdftex.def Info: pic/high/noto2.jpg  used on input line 37.
+(pdftex.def)             Requested size: 129.06377pt x 95.45697pt.
+<pic/high/noto3.jpg, id=555, 356.33125pt x 255.95625pt>
+File: pic/high/noto3.jpg Graphic file (type jpg)
+<use pic/high/noto3.jpg>
+Package pdftex.def Info: pic/high/noto3.jpg  used on input line 38.
+(pdftex.def)             Requested size: 129.06377pt x 92.70657pt.
+<pic/high/noto4.jpg, id=556, 583.17876pt x 441.65pt>
+File: pic/high/noto4.jpg Graphic file (type jpg)
+<use pic/high/noto4.jpg>
+Package pdftex.def Info: pic/high/noto4.jpg  used on input line 39.
+(pdftex.def)             Requested size: 129.06377pt x 97.73611pt.
+)
+(./portfolio/us/mse.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+ []
+
+LaTeX Font Info:    Trying to load font information for U+fontawesometwo on inp
+ut line 7.
+(/usr/share/texmf-dist/tex/latex/fontawesome/ufontawesometwo.fd
+File: ufontawesometwo.fd 2016/05/22 Font definitions for U/fontawesometwo.
+)
+<pic/high/mse_4_daso_asciinema.jpg, id=560, 1127.56741pt x 746.01291pt>
+File: pic/high/mse_4_daso_asciinema.jpg Graphic file (type jpg)
+<use pic/high/mse_4_daso_asciinema.jpg>
+Package pdftex.def Info: pic/high/mse_4_daso_asciinema.jpg  used on input line 
+10.
+(pdftex.def)             Requested size: 322.65533pt x 213.46962pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--16
+
+ []
+
+) (./portfolio/us/pap.tex
+<pic/high/pap3.jpg, id=563, 536.0025pt x 448.67625pt>
+File: pic/high/pap3.jpg Graphic file (type jpg)
+<use pic/high/pap3.jpg>
+Package pdftex.def Info: pic/high/pap3.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 108.03365pt.
+<pic/high/pap4.jpg, id=564, 975.645pt x 975.645pt>
+File: pic/high/pap4.jpg Graphic file (type jpg)
+<use pic/high/pap4.jpg>
+Package pdftex.def Info: pic/high/pap4.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 129.05647pt.
+<pic/high/pap2.jpg, id=565, 1657.19125pt x 1242.6425pt>
+File: pic/high/pap2.jpg Graphic file (type jpg)
+<use pic/high/pap2.jpg>
+Package pdftex.def Info: pic/high/pap2.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 96.77782pt.
+<pic/high/pap1.jpg, id=566, 1371.1225pt x 770.88pt>
+File: pic/high/pap1.jpg Graphic file (type jpg)
+<use pic/high/pap1.jpg>
+Package pdftex.def Info: pic/high/pap1.jpg  used on input line 12.
+(pdftex.def)             Requested size: 129.06377pt x 72.55212pt.
+) (./portfolio/us/dci.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 15/[][]23[][] 
+ []
+
+[15{/usr/share/texmf-dist/fonts/enc/dvips/fontawesome/fontawesometwo.enc} <./pi
+c/high/wolfcut4.png> <./pic/high/wolfcut5.png> <./pic/high/wolfcut6.png> <./pic
+/high/noto5.jpg> <./pic/high/noto6.jpg> <./pic/high/noto7.jpg> <./pic/high/noto
+8.jpg> <./pic/high/noto9.jpg> <./pic/high/noto10.jpg> <./pic/high/noto11.jpg> <
+./pic/high/noto12.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 16/[][]23[][] 
+ []
+
+[16 <./pic/high/noto1.jpg> <./pic/high/noto2.jpg> <./pic/high/noto3.jpg> <./pic
+/high/noto4.jpg> <./pic/high/mse_4_daso_asciinema.jpg>]
+<pic/high/rfid5.jpg, id=587, 1890.06125pt x 2026.57124pt>
+File: pic/high/rfid5.jpg Graphic file (type jpg)
+<use pic/high/rfid5.jpg>
+Package pdftex.def Info: pic/high/rfid5.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 138.38019pt.
+<pic/high/rfid2.jpg, id=588, 1890.06125pt x 2026.57124pt>
+File: pic/high/rfid2.jpg Graphic file (type jpg)
+<use pic/high/rfid2.jpg>
+Package pdftex.def Info: pic/high/rfid2.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 138.38019pt.
+<pic/high/rfid3.jpg, id=589, 1890.06125pt x 2026.57124pt>
+File: pic/high/rfid3.jpg Graphic file (type jpg)
+<use pic/high/rfid3.jpg>
+Package pdftex.def Info: pic/high/rfid3.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 138.38019pt.
+<pic/high/rfid4.jpg, id=590, 1890.06125pt x 2026.57124pt>
+File: pic/high/rfid4.jpg Graphic file (type jpg)
+<use pic/high/rfid4.jpg>
+Package pdftex.def Info: pic/high/rfid4.jpg  used on input line 12.
+(pdftex.def)             Requested size: 129.06377pt x 138.38019pt.
+<pic/high/hango1.jpg, id=594, 364.36125pt x 273.02pt>
+File: pic/high/hango1.jpg Graphic file (type jpg)
+<use pic/high/hango1.jpg>
+Package pdftex.def Info: pic/high/hango1.jpg  used on input line 26.
+(pdftex.def)             Requested size: 129.06377pt x 96.70822pt.
+<pic/high/hango2.jpg, id=595, 342.27875pt x 256.96pt>
+File: pic/high/hango2.jpg Graphic file (type jpg)
+<use pic/high/hango2.jpg>
+Package pdftex.def Info: pic/high/hango2.jpg  used on input line 27.
+(pdftex.def)             Requested size: 129.06377pt x 96.89299pt.
+<pic/high/hango3.jpg, id=596, 460.72125pt x 256.96pt>
+File: pic/high/hango3.jpg Graphic file (type jpg)
+<use pic/high/hango3.jpg>
+Package pdftex.def Info: pic/high/hango3.jpg  used on input line 28.
+(pdftex.def)             Requested size: 129.06377pt x 71.97968pt.
+<pic/high/hango4.jpg, id=597, 510.90875pt x 382.42876pt>
+File: pic/high/hango4.jpg Graphic file (type jpg)
+<use pic/high/hango4.jpg>
+Package pdftex.def Info: pic/high/hango4.jpg  used on input line 29.
+(pdftex.def)             Requested size: 129.06377pt x 96.6048pt.
+<pic/high/hango5.jpg, id=598, 513.92pt x 414.54875pt>
+File: pic/high/hango5.jpg Graphic file (type jpg)
+<use pic/high/hango5.jpg>
+Package pdftex.def Info: pic/high/hango5.jpg  used on input line 36.
+(pdftex.def)             Requested size: 129.06377pt x 104.10501pt.
+<pic/high/hango6.jpg, id=599, 403.5075pt x 417.56pt>
+File: pic/high/hango6.jpg Graphic file (type jpg)
+<use pic/high/hango6.jpg>
+Package pdftex.def Info: pic/high/hango6.jpg  used on input line 37.
+(pdftex.def)             Requested size: 129.06377pt x 133.5582pt.
+<pic/high/hango7.jpg, id=600, 385.44pt x 308.15125pt>
+File: pic/high/hango7.jpg Graphic file (type jpg)
+<use pic/high/hango7.jpg>
+Package pdftex.def Info: pic/high/hango7.jpg  used on input line 38.
+(pdftex.def)             Requested size: 129.06377pt x 103.18076pt.
+<pic/high/hango8.jpg, id=601, 404.51125pt x 355.3275pt>
+File: pic/high/hango8.jpg Graphic file (type jpg)
+<use pic/high/hango8.jpg>
+Package pdftex.def Info: pic/high/hango8.jpg  used on input line 39.
+(pdftex.def)             Requested size: 129.06377pt x 113.37096pt.
+)
+(./portfolio/us/cnea.tex
+<pic/high/cnea_mesa1.jpg, id=605, 814.30986pt x 610.73239pt>
+File: pic/high/cnea_mesa1.jpg Graphic file (type jpg)
+<use pic/high/cnea_mesa1.jpg>
+Package pdftex.def Info: pic/high/cnea_mesa1.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 96.79659pt.
+<pic/high/cnea_mesa2.jpg, id=606, 635.37375pt x 467.7475pt>
+File: pic/high/cnea_mesa2.jpg Graphic file (type jpg)
+<use pic/high/cnea_mesa2.jpg>
+Package pdftex.def Info: pic/high/cnea_mesa2.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 95.01097pt.
+<pic/high/cnea_coin1.jpg, id=607, 659.59099pt x 494.69324pt>
+File: pic/high/cnea_coin1.jpg Graphic file (type jpg)
+<use pic/high/cnea_coin1.jpg>
+Package pdftex.def Info: pic/high/cnea_coin1.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 96.79314pt.
+<pic/high/cnea_coin2.jpg, id=608, 542.025pt x 450.68375pt>
+File: pic/high/cnea_coin2.jpg Graphic file (type jpg)
+<use pic/high/cnea_coin2.jpg>
+Package pdftex.def Info: pic/high/cnea_coin2.jpg  used on input line 12.
+(pdftex.def)             Requested size: 129.06377pt x 107.31357pt.
+<pic/high/cnea_cuipet1.jpg, id=609, 1059.96pt x 596.2275pt>
+File: pic/high/cnea_cuipet1.jpg Graphic file (type jpg)
+<use pic/high/cnea_cuipet1.jpg>
+Package pdftex.def Info: pic/high/cnea_cuipet1.jpg  used on input line 19.
+(pdftex.def)             Requested size: 258.11934pt x 145.18999pt.
+<pic/high/cnea_cuipet5.jpg, id=610, 1098.1025pt x 618.31pt>
+File: pic/high/cnea_cuipet5.jpg Graphic file (type jpg)
+<use pic/high/cnea_cuipet5.jpg>
+Package pdftex.def Info: pic/high/cnea_cuipet5.jpg  used on input line 20.
+(pdftex.def)             Requested size: 258.11934pt x 145.33116pt.
+<pic/high/cnea_cuipet3.jpg, id=611, 963.6pt x 542.025pt>
+File: pic/high/cnea_cuipet3.jpg Graphic file (type jpg)
+<use pic/high/cnea_cuipet3.jpg>
+Package pdftex.def Info: pic/high/cnea_cuipet3.jpg  used on input line 21.
+(pdftex.def)             Requested size: 258.11934pt x 145.19081pt.
+<pic/high/cnea_cuipet4.jpg, id=612, 1059.96pt x 596.2275pt>
+File: pic/high/cnea_cuipet4.jpg Graphic file (type jpg)
+<use pic/high/cnea_cuipet4.jpg>
+Package pdftex.def Info: pic/high/cnea_cuipet4.jpg  used on input line 22.
+(pdftex.def)             Requested size: 258.11934pt x 145.18999pt.
+) (./portfolio/us/seconsat.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 17/[][]23[][] 
+ []
+
+[17 <./pic/high/pap3.jpg> <./pic/high/pap4.jpg> <./pic/high/pap2.jpg> <./pic/hi
+gh/pap1.jpg> <./pic/high/rfid5.jpg> <./pic/high/rfid2.jpg> <./pic/high/rfid3.jp
+g> <./pic/high/rfid4.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 18/[][]23[][] 
+ []
+
+[18 <./pic/high/hango1.jpg> <./pic/high/hango2.jpg> <./pic/high/hango3.jpg> <./
+pic/high/hango4.jpg> <./pic/high/hango5.jpg> <./pic/high/hango6.jpg> <./pic/hig
+h/hango7.jpg> <./pic/high/hango8.jpg> <./pic/high/cnea_mesa1.jpg> <./pic/high/c
+nea_mesa2.jpg> <./pic/high/cnea_coin1.jpg> <./pic/high/cnea_coin2.jpg>]
+<pic/high/seconsat1.jpg, id=632, 408.52625pt x 308.15125pt>
+File: pic/high/seconsat1.jpg Graphic file (type jpg)
+<use pic/high/seconsat1.jpg>
+Package pdftex.def Info: pic/high/seconsat1.jpg  used on input line 8.
+(pdftex.def)             Requested size: 263.50214pt x 198.76778pt.
+<pic/high/seconsat2.jpg, id=633, 616.3025pt x 402.50375pt>
+File: pic/high/seconsat2.jpg Graphic file (type jpg)
+<use pic/high/seconsat2.jpg>
+Package pdftex.def Info: pic/high/seconsat2.jpg  used on input line 9.
+(pdftex.def)             Requested size: 263.50214pt x 172.0967pt.
+)
+(./portfolio/us/xenon.tex
+<pic/high/xenon4.jpg, id=636, 642.4pt x 481.8pt>
+File: pic/high/xenon4.jpg Graphic file (type jpg)
+<use pic/high/xenon4.jpg>
+Package pdftex.def Info: pic/high/xenon4.jpg  used on input line 8.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/xenon1.jpg, id=637, 481.8pt x 361.35pt>
+File: pic/high/xenon1.jpg Graphic file (type jpg)
+<use pic/high/xenon1.jpg>
+Package pdftex.def Info: pic/high/xenon1.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 96.79387pt.
+<pic/high/xenon2.jpg, id=638, 803.0pt x 803.0pt>
+File: pic/high/xenon2.jpg Graphic file (type jpg)
+<use pic/high/xenon2.jpg>
+Package pdftex.def Info: pic/high/xenon2.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 129.0585pt.
+<pic/high/xenon3.jpg, id=639, 642.4pt x 481.8pt>
+File: pic/high/xenon3.jpg Graphic file (type jpg)
+<use pic/high/xenon3.jpg>
+Package pdftex.def Info: pic/high/xenon3.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+) (./portfolio/us/pointer.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 19/[][]23[][] 
+ []
+
+[19 <./pic/high/cnea_cuipet1.jpg> <./pic/high/cnea_cuipet5.jpg> <./pic/high/cne
+a_cuipet3.jpg> <./pic/high/cnea_cuipet4.jpg> <./pic/high/seconsat1.jpg> <./pic/
+high/seconsat2.jpg>]
+<pic/high/pointer1.jpg, id=651, 306.14375pt x 401.5pt>
+File: pic/high/pointer1.jpg Graphic file (type jpg)
+<use pic/high/pointer1.jpg>
+Package pdftex.def Info: pic/high/pointer1.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 169.25986pt.
+<pic/high/pointer2.jpg, id=652, 377.41pt x 463.7325pt>
+File: pic/high/pointer2.jpg Graphic file (type jpg)
+<use pic/high/pointer2.jpg>
+Package pdftex.def Info: pic/high/pointer2.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 158.57976pt.
+<pic/high/pointer3.jpg, id=653, 609.27625pt x 807.015pt>
+File: pic/high/pointer3.jpg Graphic file (type jpg)
+<use pic/high/pointer3.jpg>
+Package pdftex.def Info: pic/high/pointer3.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 170.94351pt.
+<pic/high/pointer4.jpg, id=654, 735.74875pt x 1181.41376pt>
+File: pic/high/pointer4.jpg Graphic file (type jpg)
+<use pic/high/pointer4.jpg>
+Package pdftex.def Info: pic/high/pointer4.jpg  used on input line 12.
+(pdftex.def)             Requested size: 129.06377pt x 207.23723pt.
+) (./portfolio/us/piscina.tex
+<pic/high/piscina1.jpg, id=657, 3450.8925pt x 2588.67125pt>
+File: pic/high/piscina1.jpg Graphic file (type jpg)
+<use pic/high/piscina1.jpg>
+Package pdftex.def Info: pic/high/piscina1.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 96.81422pt.
+<pic/high/piscina5.jpg, id=658, 642.4pt x 481.8pt>
+File: pic/high/piscina5.jpg Graphic file (type jpg)
+<use pic/high/piscina5.jpg>
+Package pdftex.def Info: pic/high/piscina5.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/piscina3.jpg, id=659, 642.4pt x 481.8pt>
+File: pic/high/piscina3.jpg Graphic file (type jpg)
+<use pic/high/piscina3.jpg>
+Package pdftex.def Info: pic/high/piscina3.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/piscina4.jpg, id=660, 642.4pt x 481.8pt>
+File: pic/high/piscina4.jpg Graphic file (type jpg)
+<use pic/high/piscina4.jpg>
+Package pdftex.def Info: pic/high/piscina4.jpg  used on input line 12.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+) (./portfolio/us/colmena.tex
+<pic/high/colmena1.jpg, id=664, 3212.0pt x 2409.0pt>
+File: pic/high/colmena1.jpg Graphic file (type jpg)
+<use pic/high/colmena1.jpg>
+Package pdftex.def Info: pic/high/colmena1.jpg  used on input line 6.
+(pdftex.def)             Requested size: 129.06377pt x 96.78468pt.
+<pic/high/colmena2.jpg, id=665, 3212.0pt x 2409.0pt>
+File: pic/high/colmena2.jpg Graphic file (type jpg)
+<use pic/high/colmena2.jpg>
+Package pdftex.def Info: pic/high/colmena2.jpg  used on input line 7.
+(pdftex.def)             Requested size: 129.06377pt x 96.78468pt.
+<pic/high/colmena3.jpg, id=666, 734.745pt x 517.935pt>
+File: pic/high/colmena3.jpg Graphic file (type jpg)
+<use pic/high/colmena3.jpg>
+Package pdftex.def Info: pic/high/colmena3.jpg  used on input line 8.
+(pdftex.def)             Requested size: 129.06377pt x 90.9798pt.
+<pic/high/colmena4.jpg, id=667, 303.1325pt x 297.11pt>
+File: pic/high/colmena4.jpg Graphic file (type jpg)
+<use pic/high/colmena4.jpg>
+Package pdftex.def Info: pic/high/colmena4.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 126.49901pt.
+<pic/high/ledcover1.jpg, id=670, 873.2625pt x 604.2575pt>
+File: pic/high/ledcover1.jpg Graphic file (type jpg)
+<use pic/high/ledcover1.jpg>
+Package pdftex.def Info: pic/high/ledcover1.jpg  used on input line 18.
+(pdftex.def)             Requested size: 129.06377pt x 89.30699pt.
+<pic/high/ledcover2.jpg, id=671, 613.29124pt x 502.87875pt>
+File: pic/high/ledcover2.jpg Graphic file (type jpg)
+<use pic/high/ledcover2.jpg>
+Package pdftex.def Info: pic/high/ledcover2.jpg  used on input line 19.
+(pdftex.def)             Requested size: 129.06377pt x 105.8225pt.
+<pic/high/ledcover3.jpg, id=672, 1724.4425pt x 1292.83pt>
+File: pic/high/ledcover3.jpg Graphic file (type jpg)
+<use pic/high/ledcover3.jpg>
+Package pdftex.def Info: pic/high/ledcover3.jpg  used on input line 20.
+(pdftex.def)             Requested size: 129.06377pt x 96.74106pt.
+<pic/high/ledcover4.jpg, id=673, 2150.0325pt x 2490.30376pt>
+File: pic/high/ledcover4.jpg Graphic file (type jpg)
+<use pic/high/ledcover4.jpg>
+Package pdftex.def Info: pic/high/ledcover4.jpg  used on input line 21.
+(pdftex.def)             Requested size: 129.06377pt x 149.48778pt.
+) (./portfolio/us/vba.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 20/[][]23[][] 
+ []
+
+[20 <./pic/high/xenon4.jpg> <./pic/high/xenon1.jpg> <./pic/high/xenon2.jpg> <./
+pic/high/xenon3.jpg> <./pic/high/pointer1.jpg> <./pic/high/pointer2.jpg> <./pic
+/high/pointer3.jpg> <./pic/high/pointer4.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 21/[][]23[][] 
+ []
+
+[21 <./pic/high/piscina1.jpg> <./pic/high/piscina5.jpg> <./pic/high/piscina3.jp
+g> <./pic/high/piscina4.jpg> <./pic/high/colmena1.jpg> <./pic/high/colmena2.jpg
+> <./pic/high/colmena3.jpg> <./pic/high/colmena4.jpg> <./pic/high/ledcover1.jpg
+> <./pic/high/ledcover2.jpg> <./pic/high/ledcover3.jpg> <./pic/high/ledcover4.j
+pg>]
+<pic/high/vba1.jpg, id=692, 837.48177pt x 411.14949pt>
+File: pic/high/vba1.jpg Graphic file (type jpg)
+<use pic/high/vba1.jpg>
+Package pdftex.def Info: pic/high/vba1.jpg  used on input line 15.
+(pdftex.def)             Requested size: 161.32767pt x 79.19827pt.
+<pic/high/vba2.jpg, id=693, 837.48177pt x 411.14949pt>
+File: pic/high/vba2.jpg Graphic file (type jpg)
+<use pic/high/vba2.jpg>
+Package pdftex.def Info: pic/high/vba2.jpg  used on input line 16.
+(pdftex.def)             Requested size: 161.32767pt x 79.19827pt.
+<pic/high/vba3.jpg, id=694, 1384.17125pt x 679.53876pt>
+File: pic/high/vba3.jpg Graphic file (type jpg)
+<use pic/high/vba3.jpg>
+Package pdftex.def Info: pic/high/vba3.jpg  used on input line 17.
+(pdftex.def)             Requested size: 161.32767pt x 79.19775pt.
+) (./portfolio/us/koner.tex
+<pic/high/koner1.jpg, id=696, 642.4pt x 481.8pt>
+File: pic/high/koner1.jpg Graphic file (type jpg)
+<use pic/high/koner1.jpg>
+Package pdftex.def Info: pic/high/koner1.jpg  used on input line 8.
+(pdftex.def)             Requested size: 241.9874pt x 181.49059pt.
+<pic/high/koner2.jpg, id=697, 642.4pt x 481.8pt>
+File: pic/high/koner2.jpg Graphic file (type jpg)
+<use pic/high/koner2.jpg>
+Package pdftex.def Info: pic/high/koner2.jpg  used on input line 9.
+(pdftex.def)             Requested size: 241.9874pt x 181.49059pt.
+) (./portfolio/us/digicard.tex
+<pic/high/digicard1.jpg, id=700, 706.64pt x 553.06625pt>
+File: pic/high/digicard1.jpg Graphic file (type jpg)
+<use pic/high/digicard1.jpg>
+Package pdftex.def Info: pic/high/digicard1.jpg  used on input line 6.
+(pdftex.def)             Requested size: 129.06377pt x 101.01602pt.
+<pic/high/digicard2.jpg, id=701, 643.74957pt x 342.52336pt>
+File: pic/high/digicard2.jpg Graphic file (type jpg)
+<use pic/high/digicard2.jpg>
+Package pdftex.def Info: pic/high/digicard2.jpg  used on input line 7.
+(pdftex.def)             Requested size: 129.06377pt x 68.6707pt.
+<pic/high/digicard3.jpg, id=702, 2209.25375pt x 1658.195pt>
+File: pic/high/digicard3.jpg Graphic file (type jpg)
+<use pic/high/digicard3.jpg>
+Package pdftex.def Info: pic/high/digicard3.jpg  used on input line 8.
+(pdftex.def)             Requested size: 129.06377pt x 96.856pt.
+<pic/high/digicard4.jpg, id=703, 1292.4285pt x 1106.9355pt>
+File: pic/high/digicard4.jpg Graphic file (type jpg)
+<use pic/high/digicard4.jpg>
+Package pdftex.def Info: pic/high/digicard4.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 110.53113pt.
+)
+(./portfolio/us/softron.tex
+<pic/high/softron1.jpg, id=707, 642.4pt x 481.8pt>
+File: pic/high/softron1.jpg Graphic file (type jpg)
+<use pic/high/softron1.jpg>
+Package pdftex.def Info: pic/high/softron1.jpg  used on input line 8.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/softron2.jpg, id=708, 642.4pt x 481.8pt>
+File: pic/high/softron2.jpg Graphic file (type jpg)
+<use pic/high/softron2.jpg>
+Package pdftex.def Info: pic/high/softron2.jpg  used on input line 9.
+(pdftex.def)             Requested size: 129.06377pt x 96.79204pt.
+<pic/high/softron3.jpg, id=709, 490.83376pt x 481.8pt>
+File: pic/high/softron3.jpg Graphic file (type jpg)
+<use pic/high/softron3.jpg>
+Package pdftex.def Info: pic/high/softron3.jpg  used on input line 10.
+(pdftex.def)             Requested size: 129.06377pt x 126.68391pt.
+<pic/high/softron4.jpg, id=710, 500.87125pt x 448.67625pt>
+File: pic/high/softron4.jpg Graphic file (type jpg)
+<use pic/high/softron4.jpg>
+Package pdftex.def Info: pic/high/softron4.jpg  used on input line 11.
+(pdftex.def)             Requested size: 129.06377pt x 115.61244pt.
+) (./portfolio/us/titulos.tex
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 22/[][]23[][] 
+ []
+
+[22 <./pic/high/vba1.jpg> <./pic/high/vba2.jpg> <./pic/high/vba3.jpg> <./pic/hi
+gh/koner1.jpg> <./pic/high/koner2.jpg>]
+<pic/high/titulo_itba.jpg, id=720, 3244.12pt x 2611.7575pt>
+File: pic/high/titulo_itba.jpg Graphic file (type jpg)
+<use pic/high/titulo_itba.jpg>
+Package pdftex.def Info: pic/high/titulo_itba.jpg  used on input line 7.
+(pdftex.def)             Requested size: 241.9874pt x 194.79735pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 7--8
+[][] 
+ []
+
+<pic/high/foto_entrega_titulo.jpg, id=721, 2376.88pt x 1630.09pt>
+File: pic/high/foto_entrega_titulo.jpg Graphic file (type jpg)
+<use pic/high/foto_entrega_titulo.jpg>
+Package pdftex.def Info: pic/high/foto_entrega_titulo.jpg  used on input line 1
+3.
+(pdftex.def)             Requested size: 241.9874pt x 165.95357pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 13--14
+[][] 
+ []
+
+<pic/high/medalla_i+d_1.jpg, id=722, 642.4pt x 481.8pt>
+File: pic/high/medalla_i+d_1.jpg Graphic file (type jpg)
+<use pic/high/medalla_i+d_1.jpg>
+Package pdftex.def Info: pic/high/medalla_i+d_1.jpg  used on input line 19.
+(pdftex.def)             Requested size: 129.06015pt x 96.79204pt.
+<pic/high/medalla_i+d_2.jpg, id=723, 642.4pt x 481.8pt>
+File: pic/high/medalla_i+d_2.jpg Graphic file (type jpg)
+<use pic/high/medalla_i+d_2.jpg>
+Package pdftex.def Info: pic/high/medalla_i+d_2.jpg  used on input line 20.
+(pdftex.def)             Requested size: 129.06015pt x 96.79204pt.
+<pic/high/robot.jpg, id=724, 605.6226pt x 466.02106pt>
+File: pic/high/robot.jpg Graphic file (type jpg)
+<use pic/high/robot.jpg>
+Package pdftex.def Info: pic/high/robot.jpg  used on input line 27.
+(pdftex.def)             Requested size: 295.76602pt x 227.59856pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 27--28
+[][] 
+ []
+
+<pic/high/robotdiario.jpg, id=725, 1496.59125pt x 1935.23pt>
+File: pic/high/robotdiario.jpg Graphic file (type jpg)
+<use pic/high/robotdiario.jpg>
+Package pdftex.def Info: pic/high/robotdiario.jpg  used on input line 41.
+(pdftex.def)             Requested size: 215.09808pt x 278.13548pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 41--42
+ [] 
+ []
+
+<pic/high/inteligencia_artificial.jpg, id=726, 647.41875pt x 409.89136pt>
+File: pic/high/inteligencia_artificial.jpg Graphic file (type jpg)
+<use pic/high/inteligencia_artificial.jpg>
+Package pdftex.def Info: pic/high/inteligencia_artificial.jpg  used on input li
+ne 48.
+(pdftex.def)             Requested size: 295.76602pt x 187.25139pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 48--49
+[][] 
+ []
+
+<pic/high/sadio.jpg, id=727, 619.71526pt x 423.7431pt>
+File: pic/high/sadio.jpg Graphic file (type jpg)
+<use pic/high/sadio.jpg>
+Package pdftex.def Info: pic/high/sadio.jpg  used on input line 61.
+(pdftex.def)             Requested size: 241.9874pt x 165.46603pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 61--62
+[][] 
+ []
+
+<pic/high/cacic.jpg, id=730, 623.931pt x 357.2547pt>
+File: pic/high/cacic.jpg Graphic file (type jpg)
+<use pic/high/cacic.jpg>
+Package pdftex.def Info: pic/high/cacic.jpg  used on input line 67.
+(pdftex.def)             Requested size: 241.9874pt x 138.56013pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 67--68
+[][] 
+ []
+
+<courses/cursolatex.pdf, id=734, 845.1575pt x 597.23125pt>
+File: courses/cursolatex.pdf Graphic file (type pdf)
+<use courses/cursolatex.pdf>
+Package pdftex.def Info: courses/cursolatex.pdf  used on input line 80.
+(pdftex.def)             Requested size: 241.9874pt x 170.99638pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 80--81
+[][] 
+ []
+
+<pic/high/clase_robot_siglo21.jpg, id=737, 2358.8125pt x 1562.83875pt>
+File: pic/high/clase_robot_siglo21.jpg Graphic file (type jpg)
+<use pic/high/clase_robot_siglo21.jpg>
+Package pdftex.def Info: pic/high/clase_robot_siglo21.jpg  used on input line 8
+6.
+(pdftex.def)             Requested size: 241.9874pt x 160.32317pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 86--87
+[][] 
+ []
+
+<courses/toeic.jpg, id=740, 149.358pt x 67.2111pt>
+File: courses/toeic.jpg Graphic file (type jpg)
+<use courses/toeic.jpg>
+Package pdftex.def Info: courses/toeic.jpg  used on input line 92.
+(pdftex.def)             Requested size: 241.9874pt x 108.90395pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 92--93
+[][] 
+ []
+
+<courses/latam_2018.pdf, id=743, 845.07718pt x 597.55246pt>
+File: courses/latam_2018.pdf Graphic file (type pdf)
+<use courses/latam_2018.pdf>
+Package pdftex.def Info: courses/latam_2018.pdf  used on input line 98.
+(pdftex.def)             Requested size: 241.9874pt x 171.10658pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 98--99
+[][] 
+ []
+
+
+
+pdfTeX warning: pdflatex (file ./courses/latam_2020.pdf): PDF inclusion: found 
+PDF version <1.7>, but at most version <1.5> allowed
+<courses/latam_2020.pdf, id=746, 722.7pt x 542.025pt>
+File: courses/latam_2020.pdf Graphic file (type pdf)
+<use courses/latam_2020.pdf>
+Package pdftex.def Info: courses/latam_2020.pdf  used on input line 104.
+(pdftex.def)             Requested size: 241.9874pt x 181.49059pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 104--105
+[][] 
+ []
+
+<pic/high/codility_palladium_certificate.png, id=750, 960.58875pt x 757.83125pt
+>
+File: pic/high/codility_palladium_certificate.png Graphic file (type png)
+<use pic/high/codility_palladium_certificate.png>
+Package pdftex.def Info: pic/high/codility_palladium_certificate.png  used on i
+nput line 117.
+(pdftex.def)             Requested size: 241.9874pt x 190.90279pt.
+
+Overfull \hbox (0.79999pt too wide) in paragraph at lines 117--118
+[][] 
+ []
+
+))
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 23/[][]23[][] 
+ []
+
+[23 <./pic/high/digicard1.jpg> <./pic/high/digicard2.jpg> <./pic/high/digicard3
+.jpg> <./pic/high/digicard4.jpg> <./pic/high/softron1.jpg> <./pic/high/softron2
+.jpg> <./pic/high/softron3.jpg> <./pic/high/softron4.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 24/[][]23[][] 
+ []
+
+[24 <./pic/high/titulo_itba.jpg> <./pic/high/foto_entrega_titulo.jpg> <./pic/hi
+gh/medalla_i+d_1.jpg> <./pic/high/medalla_i+d_2.jpg> <./pic/high/robot.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 25/[][]23[][] 
+ []
+
+[25
+pdfTeX warning (ext4): destination with the same identifier (name{figure.36}) h
+as been already used, duplicate ignored
+<argument> ...shipout:D \box_use:N \l_shipout_box 
+                                                  \__shipout_drop_firstpage_...
+l.28 \end{document}
+                    <./pic/high/robotdiario.jpg> <./pic/high/inteligencia_artif
+icial.jpg> <./pic/high/sadio.jpg> <./pic/high/cacic.jpg>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 26/[][]23[][] 
+ []
+
+[26 <./courses/cursolatex.pdf> <./pic/high/clase_robot_siglo21.jpg> <./courses/
+toeic.jpg> <./courses/latam_2018.pdf
+
+pdfTeX warning: pdflatex (file ./courses/latam_2018.pdf): PDF inclusion: multip
+le pdfs with page group included in a single page
+> <./courses/latam_2020.pdf
+
+pdfTeX warning: pdflatex (file ./courses/latam_2020.pdf): PDF inclusion: multip
+le pdfs with page group included in a single page
+>]
+Overfull \hbox (4.49997pt too wide) has occurred while \output is active
+[]|\T1/lmss/m/sl/10 (-20) 27/[][]23[][] 
+ []
+
+[27 <./pic/high/codility_palladium_certificate.png>] (./cv.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-02-20>
+ ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `cv.out' has not changed.
+(rerunfilecheck)             Checksum: 3ADEFA4C792DAEA6954B28E008B8962D;6536.
+ ) 
+Here is how much of TeX's memory you used:
+ 31915 strings out of 475973
+ 604090 string characters out of 5791054
+ 2043187 words of memory out of 5000000
+ 52990 multiletter control sequences out of 15000+600000
+ 664589 words of font info for 219 fonts, out of 8000000 for 9000
+ 62 hyphenation exceptions out of 8191
+ 123i,23n,137p,1069b,1264s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texmf-dist/fonts/type1/public/fontawesome/FontAwesome.pfb></usr/s
+hare/texmf-dist/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf-dist/fonts/
+type1/public/lm/lmss10.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmss12.
+pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmss17.pfb></usr/share/texmf-d
+ist/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf-dist/fonts/type1/public/l
+m/lmssbo10.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmssbx10.pfb></usr/
+share/texmf-dist/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf-dist/fonts
+/type1/public/lm/lmsso12.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmsso
+17.pfb></usr/share/texmf-dist/fonts/type1/public/lm/lmsso8.pfb></usr/share/texm
+f-dist/fonts/type1/public/marvosym/marvosym.pfb>
+Output written on cv.pdf (27 pages, 25405840 bytes).
+PDF statistics:
+ 942 PDF objects out of 1000 (max. 8388607)
+ 691 compressed objects within 7 object streams
+ 146 named destinations out of 1000 (max. 500000)
+ 62605 words of extra memory for PDF output out of 74296 (max. 10000000)
+

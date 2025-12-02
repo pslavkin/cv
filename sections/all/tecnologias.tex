@@ -1,0 +1,89 @@
+%defino colores para lo bueno mediano y malo
+\definecolor{colorhig}{HTML}{c2cfff}
+\definecolor{colormed}{HTML}{ccd9ff}
+\definecolor{colorlow}{HTML}{d4e0ff}
+\newcommand{\wrapcolorbox}[2][]{\colorbox{#1}{\parbox{\dimexpr\linewidth-2\fboxsep}{#2}}}
+
+\newcommand { \proglangadvanced }{\wrapcolorbox[colorhig] { C, C++, Python, ASM assembler, Verilog, VHDL, Octave}}
+\newcommand { \proglangmedium   }{\wrapcolorbox[colormed] { C\#, Pascal, bash, makefiles, openHab, flask, Javascript, \textsc { html}, css, }}
+\newcommand { \proglangbasic    }{\wrapcolorbox[colorlow] { Java, php}}
+
+\newcommand { \osadvanced } {\wrapcolorbox[colorhig] {Linux (Manjaro, Debian, Crunchbang, Bunsenlabs, Ubuntu, Slackware), FreeRTOS, Windows(Win10, Seven, XP, NT, Server2003) }}
+\newcommand { \osmedium   } {\wrapcolorbox[colormed] {FreeBSD}}
+\newcommand { \osbasic    } {\wrapcolorbox[colorlow] {OSEK, plan9, VXWorks, RTems}}
+
+\newcommand { \computerprogadvanced } {\wrapcolorbox[colorhig] {
+         \begin{tabular} {llll}
+            \textbf{vim}\yearinc{15}      &\textbf{git}\yearinc{8}   &mercurial                 &bash\\
+            ssh                           &anaconda                  &pyfda                     &jupyther\\
+            ipython                       &screen                    &\textbf{tmux}\yearinc{6}  &Kicad\\
+            Allegro PCB Router            &Orcad16 Design CIS        &Orcad16 Layout            &Orcad16 Pspice\\
+            gnumeric                      &mutt                      &\LaTeX                    &Cura\\
+            Pronterface                   &Freecad                   &Slic3r                    &Mach3\\
+            LinuxCNC                      &Rhinoceros                &RhinoCam                  &Flash MX\\
+            Borland C++ Builder           &gcc                       &gdb                       &pudb\\
+            openocd                       &ncurses                   &cdk                       &Microsoft Visual Studio\\
+            Libero 12.x                   &Softconsole               &Xilinx (ISE y Vivado)     &gtkwave\\
+            icarus                        &ghdl                      &cocotb                    &redmine\\
+            cups                          &Swat                      &Samba                     &ceedling\\
+            crypsetup                     &Wireshark                 &VirtualBox                &pass\\
+            gnuplot                       &LibreOffice               &Freecad                   &numpy
+         \end{tabular}
+         }
+      } 
+\newcommand {\computerprogmedium} {\wrapcolorbox[colormed] {
+         \begin{tabular} {llll}
+            OpenOffice &Eclipse           &Matlab       &Jenkyns\\
+            Mathcad    &quemu             &Arduino IDE  &svn\\
+            ffmpeg     &Openscam          &Webadmin     &SonarQube\\
+            gitlab     &gitlab runners    &CD/CI        &\\
+         \end{tabular}
+         }
+      } 
+\newcommand { \computerprogbasic    } {\wrapcolorbox[colorlow] {Quartus II, Delphi, Blender, Krita, odoo ERP }}
+
+\newcommand { \softtechadvanced } {\wrapcolorbox[colorhig] {
+         \begin{tabular} {llllllllll}
+            linux device drivers& device tree& Das U-Boot& buildroot & & & & & &
+         \end{tabular}
+         }
+      } 
+\newcommand { \softtechmedium   } {\wrapcolorbox[colormed] {
+         \begin{tabular} {llllllllll}
+            NASA CFS & & & & & & & & &
+         \end{tabular}
+         }
+      } 
+\newcommand { \softtechbasic    } {\wrapcolorbox[colorlow] {
+         \begin{tabular} {llllllllll}
+            Yocto& nmigen& & & & & & & &
+         \end{tabular}
+         }
+      } 
+
+
+\newcommand { \protocoladvanced } {\wrapcolorbox[colorhig]{
+         \begin{tabular} {llllllllll}
+            Ethernet &lwIP    &TCP  &IPv4       &SNMP    &SMTP &NTP  &ARP  &UDP  &SCI     \\
+            SPI      &I2C     &LVDS &USB FS/HS  &Zigbee  &RFID &PWM  &ADC  &DAC  &1-Wire  \\
+            RS232    &RS485   &PoE+ &MQTT       &        &     &     &     &     &
+         \end{tabular}
+         }
+      } 
+\newcommand { \protocolmedium   } {\wrapcolorbox[colormed]{
+         \begin{tabular} {llllllllll}
+            IPv6     &CAN     &6LoWPAN &IEEE 802.15.4 &I2S  &Radius  &Modbus  &  &
+         \end{tabular}
+         }
+      } 
+\newcommand { \protocolbasic    } {\wrapcolorbox[colorlow]{
+         \begin{tabular} {llllllllll}
+            HTTP& Lora& MIPI & & & & & & &
+         \end{tabular}
+         }
+      } 
+
+\newcommand { \othertechadvanced } {\wrapcolorbox[colorhig]{\dicothertechadv}}
+\newcommand { \othertechmedium   } {\wrapcolorbox[colormed]{\dicothertechmed}}
+\newcommand { \othertechbasic    } {\wrapcolorbox[colorlow]{\dicothertechlow}}
+
